@@ -55,7 +55,6 @@ This work is part of the AICTE Data Analysis Virtual Internship.
 - Internship Period: 10th September 2025 to 8th October 2025
 - Apply ID: APPLY_175569094368a5b7bfb59cb
 - Internship ID: INTERNSHIP_17546440516895be537820f
-- Offer Letter Date: 09th September 2025
 
 Benefits provided by the internship include access to VOIS for Tech e-learning, curated technical courses, project-based learning, masterclasses by SMEs, opportunities to solve real-world challenges, and certification from AICTE and Edunet Foundation.
 
